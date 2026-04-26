@@ -18,8 +18,8 @@
 
 ## Запуск
 ```bash
-git clone <repo-url>
-cd hw5_mlops_project
+git clone https://github.com/EgorStud/RM_HW5_mlops_project.git
+cd RM_HW5_mlops_project
 pip install -r requirements.txt
 dvc pull
 dvc repro
